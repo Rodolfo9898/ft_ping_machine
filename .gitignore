@@ -1,0 +1,4 @@
+artifacts/
+downloads/
+*.qcow2
+*.partial
